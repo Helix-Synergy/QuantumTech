@@ -117,7 +117,7 @@ export const tracks = [
     title: "Quantum Biology",
     description: (
       <>
-        Delve into {" "}
+        Dive into {" "}
         <Link to={routes.register} className="
              hover:text-one hover:decoration-accent
              transition-colors duration-300">Quantum Biology</Link>

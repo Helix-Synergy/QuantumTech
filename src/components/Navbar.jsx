@@ -72,7 +72,7 @@ const Navbar = () => {
 
         {/* Desktop Navigation */}
         <nav
-          className={`hidden lg:flex justify-between items-center text-lg font-bold-100 ${scrolled ? "gap-8 ml-20" : "gap-6 ml-16"
+          className={`hidden lg:flex justify-between items-center text-md font-bold-100 ${scrolled ? "gap-8 ml-20" : "gap-6 ml-16"
             }`}
         >
           {nav_links.map((item, index) => (
@@ -114,21 +114,20 @@ const Navbar = () => {
           </div>
         </div>
 
-        {/* Mobile Menu Button */}
-        <div className="lg:hidden ml-auto z-300">
-          <button
-            aria-label="Toggle menu"
-            onClick={() => setIsOpen(!isOpen)}
-            className="p-2 text-black hover:text-gray-700 focus:outline-none"
-          >
-            {isOpen ? <X className="w-8 h-8" /> : <Menu className="w-8 h-8" />}
-          </button>
-        </div>
+    <div className="lg:hidden ml-[190px] z-50">
+  <button
+    aria-label="Toggle menu"
+    onClick={() => setIsOpen(!isOpen)}
+    className="p-2 text-black hover:text-gray-700 focus:outline-none"
+  >
+    {isOpen ? <X className="w-8 h-8" /> : <Menu className="w-8 h-8" />}
+  </button>
+</div>
       </div>
 
       {/* Mobile Menu Dropdown */}
       {isOpen && (
-        <div className="lg:hidden bg-[#6D6D6D] px-4 pb-4 space-y-4 shadow-md">
+        <div className="lg:hidden bg-[#6D6D6D] px-4 pb-4 space-y-4 shadow-md text-right">
           {nav_links.map((item, index) => (
             <NavLink
               key={index}
@@ -143,8 +142,8 @@ const Navbar = () => {
               {item.name}
             </NavLink>
           ))}
-          <div className="flex flex-col items-center gap-2">
-            <div id="google_translate_element_mobile" className="mt-2"></div>
+          <div className="flex flex-col items-end gap-2">
+            <div id="google_translate_element_mobile_2" className="mt-2 text-right"></div>
             <Link
               to="https://helixconferences.com/buy-a-ticket"
               target="_blank"
@@ -153,10 +152,6 @@ const Navbar = () => {
             >
               Register
             </Link>
-            <div
-              id="google_translate_element"
-              className="font-sm text-white"
-            ></div>
           </div>
         </div>
       )}
