@@ -45,7 +45,7 @@ const VenueMap = () => {
         </select>
       </div> */}
 
-      <div className="rounded-xl overflow-hidden shadow-lg h-[50vh] w-[500px]">
+      <div className="rounded-xl overflow-hidden shadow-lg h-[50vh] w-full">
         <MapContainer center={position} zoom={15} scrollWheelZoom={true} className="h-full w-full">
           <TileLayer url={tileURL} attribution="&copy; CartoDB contributors" />
           <Marker position={position} icon={greenIcon}>

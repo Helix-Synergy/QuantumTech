@@ -144,6 +144,13 @@
           },
           "google_translate_element",
         );
+        new google.translate.TranslateElement(
+            {
+              pageLanguage: "en",
+              autoDisplay: true,
+            },
+            "google_translate_element_mobile",
+          );
       }
 
       window.addEventListener("load", function () {

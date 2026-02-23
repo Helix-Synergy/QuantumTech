@@ -142,99 +142,98 @@ const AbstractSubmission = () => {
       <form onSubmit={handleSubmit} className="space-y-4">
         {status.message && (
           <div
-            className={`w-full p-4 rounded-lg text-white text-center ${
-              status.type === "success" ? "bg-green-600" : "bg-red-600"
-            }`}
+            className={`w-full p-4 rounded-lg text-white text-center ${status.type === "success" ? "bg-green-600" : "bg-red-600"
+              }`}
           >
             {status.message}
           </div>
         )}
 
-  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-  <div className="flex flex-col gap-1">
-    <label htmlFor="firstName" className="text-sm font-medium text-gray-700 text-left">
-      First Name
-    </label>
-    <input
-      name="firstName"
-      value={form.firstName}
-      onChange={handleChange}
-      placeholder="First Name"
-      required
-      className="border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
-    />
-  </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="flex flex-col gap-1">
+            <label htmlFor="firstName" className="text-sm font-medium text-gray-700 text-left">
+              First Name
+            </label>
+            <input
+              name="firstName"
+              value={form.firstName}
+              onChange={handleChange}
+              placeholder="First Name"
+              required
+              className="border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+            />
+          </div>
 
-  <div className="flex flex-col gap-1">
-    <label htmlFor="lastName" className="text-sm font-medium text-gray-700 text-left">
-      Last Name
-    </label>
-    <input
-      name="lastName"
-      value={form.lastName}
-      onChange={handleChange}
-      placeholder="Last Name"
-      required
-      className="border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
-    />
-  </div>
-</div>
+          <div className="flex flex-col gap-1">
+            <label htmlFor="lastName" className="text-sm font-medium text-gray-700 text-left">
+              Last Name
+            </label>
+            <input
+              name="lastName"
+              value={form.lastName}
+              onChange={handleChange}
+              placeholder="Last Name"
+              required
+              className="border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+            />
+          </div>
+        </div>
 
-<div className="flex flex-col gap-1 mt-5">
-  <label htmlFor="email" className="text-sm font-medium text-gray-700 text-left">
-    Email
-  </label>
-  <input
-    type="email"
-    name="email"
-    value={form.email}
-    onChange={handleChange}
-    placeholder="Email"
-    required
-    className="border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
-  />
-</div>
+        <div className="flex flex-col gap-1 mt-5">
+          <label htmlFor="email" className="text-sm font-medium text-gray-700 text-left">
+            Email
+          </label>
+          <input
+            type="email"
+            name="email"
+            value={form.email}
+            onChange={handleChange}
+            placeholder="Email"
+            required
+            className="border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+          />
+        </div>
 
-<div className="flex flex-col gap-1 mt-5">
-  <label htmlFor="phone" className="text-sm font-medium text-gray-700 text-left">
-    Phone
-  </label>
-  <input
-    name="phone"
-    value={form.phone}
-    onChange={handleChange}
-    placeholder="Phone"
-    className="border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
-  />
-</div>
+        <div className="flex flex-col gap-1 mt-5">
+          <label htmlFor="phone" className="text-sm font-medium text-gray-700 text-left">
+            Phone
+          </label>
+          <input
+            name="phone"
+            value={form.phone}
+            onChange={handleChange}
+            placeholder="Phone"
+            className="border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+          />
+        </div>
 
-<div className="flex flex-col gap-1 mt-5">
-  <label htmlFor="company" className="text-sm font-medium text-gray-700 text-left">
-    Company / University
-  </label>
-  <input
-    name="company"
-    value={form.company}
-    onChange={handleChange}
-    placeholder="Company / University"
-    className="border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
-  />
-</div>
+        <div className="flex flex-col gap-1 mt-5">
+          <label htmlFor="company" className="text-sm font-medium text-gray-700 text-left">
+            Company / University
+          </label>
+          <input
+            name="company"
+            value={form.company}
+            onChange={handleChange}
+            placeholder="Company / University"
+            className="border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+          />
+        </div>
 
-<div className="flex flex-col gap-1 mt-5">
-  <label htmlFor="message" className="text-sm font-medium text-gray-700 text-left">
-    Your Message
-  </label>
-  <textarea
-    name="message"
-    value={form.message}
-    onChange={handleChange}
-    placeholder="Your Message"
-    rows={4}
-    required
-    className="border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 resize-none"
-  />
-</div>
+        <div className="flex flex-col gap-1 mt-5">
+          <label htmlFor="message" className="text-sm font-medium text-gray-700 text-left">
+            Your Message
+          </label>
+          <textarea
+            name="message"
+            value={form.message}
+            onChange={handleChange}
+            placeholder="Your Message"
+            rows={4}
+            required
+            className="border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 resize-none"
+          />
+        </div>
 
         <select
           name="interestedIn"
@@ -285,7 +284,7 @@ const AbstractSubmission = () => {
         </div>
 
         <button
-         aria-label="button"
+          aria-label="button"
           type="submit"
           disabled={loading}
           className="bg-one text-white px-4 py-2 rounded"

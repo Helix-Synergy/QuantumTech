@@ -44,7 +44,7 @@ const ContactForm = () => {
     e.preventDefault();
     setLoading(true);
     try {
-      // <-- MODIFIED: Convert form state to FormData for multipart/form-data submission
+      // Convert form state to FormData for multipart/form-data submission
       const formData = new FormData();
       for (const key in form) {
         formData.append(key, form[key]);
@@ -52,17 +52,9 @@ const ContactForm = () => {
 
       const response = await axios.post(
         "https://backend-code-6vqy.onrender.com/contact",
-        formData, // <-- CHANGED: Send FormData instead of raw form object
-        { 
-          // <-- CHANGED: Content-Type header to multipart/form-data
-          // axios automatically sets the correct 'Content-Type' with boundary for FormData
-          // so removing the explicit 'Content-Type' is often best, but if you must keep it,
-          // ensure it's 'multipart/form-data' not 'application/json'.
-          // However, axios usually handles this best when you pass FormData directly.
-          // For clarity, I'm removing the explicit header here, as it's often problematic
-          // when manually set with FormData. If you need it, uncomment the line below.
-          // headers: { "Content-Type": "multipart/form-data" }, // This line would be re-added if absolutely necessary, but axios usually handles it.
-          withCredentials: true, 
+        formData,
+        {
+          withCredentials: true,
         }
       );
       setStatus({
@@ -164,15 +156,15 @@ const ContactForm = () => {
 
   return (
     <div className="w-full 2xl:max-w-[1280px] mx-auto justify-center items-center text-center">
-   <div
-  className={`${banner_style} w-full mx-auto event-partners-banner`}
-  style={{
-    backgroundImage: "url(https://starhospitals.in/build/assets/contact-caf2cbb3.webp)",
-    backgroundSize: "cover",
-    backgroundPosition: "center",
-  }}
->
- {/* Changed to style prop if banner_style is an object */}
+      <div
+        className={`${banner_style} w-full mx-auto event-partners-banner`}
+        style={{
+          backgroundImage: "url(https://starhospitals.in/build/assets/contact-caf2cbb3.webp)",
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+        }}
+      >
+        {/* Changed to style prop if banner_style is an object */}
         <h2 className="text-slate-100 text-3xl sm:text-5xl md:text-6xl font-bold">
           Contact Us
         </h2>
@@ -186,9 +178,9 @@ const ContactForm = () => {
           </h2>
           <div
             className="w-full flex flex-col py-6 md:flex-row gap-6 "
-            // style={{
-            //   minHeight: contactFormHeight ? `${contactFormHeight}px` : "auto",
-            // }}
+          // style={{
+          //   minHeight: contactFormHeight ? `${contactFormHeight}px` : "auto",
+          // }}
           >
             {/* Webinars */}
             <div className="w-full md:w-1/2 h-[70vh] bg-white border border-one shadow-md rounded-xl overflow-hidden">
@@ -283,103 +275,102 @@ const ContactForm = () => {
             {status.message && (
               <div
                 className={`w-full p-4 rounded-lg
-                  text-white text-center ${
-                  status.type === "success" ? "bg-green-600" : "bg-red-600"
-                }`}
+                  text-white text-center ${status.type === "success" ? "bg-green-600" : "bg-red-600"
+                  }`}
               >
                 {status.message}
               </div>
             )}
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-  <div className="flex flex-col gap-1">
-    <label htmlFor="firstName" className="text-sm font-medium text-gray-700 text-left">
-      First Name
-    </label>
-    <input
-      name="firstName"
-      value={form.firstName}
-      onChange={handleChange}
-      placeholder="First Name"
-      required
-      className="border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
-    />
-  </div>
+              <div className="flex flex-col gap-1">
+                <label htmlFor="firstName" className="text-sm font-medium text-gray-700 text-left">
+                  First Name
+                </label>
+                <input
+                  name="firstName"
+                  value={form.firstName}
+                  onChange={handleChange}
+                  placeholder="First Name"
+                  required
+                  className="border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+                />
+              </div>
 
-  <div className="flex flex-col gap-1">
-    <label htmlFor="lastName" className="text-sm font-medium text-gray-700 text-left">
-      Last Name
-    </label>
-    <input
-      name="lastName"
-      value={form.lastName}
-      onChange={handleChange}
-      placeholder="Last Name"
-      required
-      className="border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
-    />
-  </div>
-</div>
+              <div className="flex flex-col gap-1">
+                <label htmlFor="lastName" className="text-sm font-medium text-gray-700 text-left">
+                  Last Name
+                </label>
+                <input
+                  name="lastName"
+                  value={form.lastName}
+                  onChange={handleChange}
+                  placeholder="Last Name"
+                  required
+                  className="border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+                />
+              </div>
+            </div>
 
-<div className="flex flex-col gap-1 mt-5">
-  <label htmlFor="email" className="text-sm font-medium text-gray-700 text-left">
-    Email
-  </label>
-  <input
-    type="email"
-    name="email"
-    value={form.email}
-    onChange={handleChange}
-    placeholder="Email"
-    required
-    className="border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
-  />
-</div>
+            <div className="flex flex-col gap-1 mt-5">
+              <label htmlFor="email" className="text-sm font-medium text-gray-700 text-left">
+                Email
+              </label>
+              <input
+                type="email"
+                name="email"
+                value={form.email}
+                onChange={handleChange}
+                placeholder="Email"
+                required
+                className="border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+              />
+            </div>
 
-<div className="flex flex-col gap-1 mt-5">
-  <label htmlFor="phone" className="text-sm font-medium text-gray-700 text-left">
-    Phone
-  </label>
-  <input
-    name="phone"
-    value={form.phone}
-    onChange={handleChange}
-    placeholder="Phone"
-    className="border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
-  />
-</div>
+            <div className="flex flex-col gap-1 mt-5">
+              <label htmlFor="phone" className="text-sm font-medium text-gray-700 text-left">
+                Phone
+              </label>
+              <input
+                name="phone"
+                value={form.phone}
+                onChange={handleChange}
+                placeholder="Phone"
+                className="border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+              />
+            </div>
 
-<div className="flex flex-col gap-1 mt-5">
-  <label htmlFor="company" className="text-sm font-medium text-gray-700 text-left">
-    Company / University
-  </label>
-  <input
-    name="company"
-    value={form.company}
-    onChange={handleChange}
-    placeholder="Company / University"
-    className="border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
-  />
-</div>
+            <div className="flex flex-col gap-1 mt-5">
+              <label htmlFor="company" className="text-sm font-medium text-gray-700 text-left">
+                Company / University
+              </label>
+              <input
+                name="company"
+                value={form.company}
+                onChange={handleChange}
+                placeholder="Company / University"
+                className="border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+              />
+            </div>
 
-<div className="flex flex-col gap-1 mt-5">
-  <label htmlFor="message" className="text-sm font-medium text-gray-700 text-left">
-    Your Message
-  </label>
-  <textarea
-    name="message"
-    value={form.message}
-    onChange={handleChange}
-    placeholder="Your Message"
-    rows={4}
-    required
-    className="border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 resize-none"
-  />
-</div>
+            <div className="flex flex-col gap-1 mt-5">
+              <label htmlFor="message" className="text-sm font-medium text-gray-700 text-left">
+                Your Message
+              </label>
+              <textarea
+                name="message"
+                value={form.message}
+                onChange={handleChange}
+                placeholder="Your Message"
+                rows={4}
+                required
+                className="border border-gray-300 p-3 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 resize-none"
+              />
+            </div>
 
 
             <button
-             aria-label="button"
+              aria-label="button"
               type="submit"
               className="bg-one w-[120px] self-center text-white px-6 py-2 rounded-lg hover:opacity-80 transition"
               disabled={loading}

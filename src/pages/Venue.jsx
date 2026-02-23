@@ -7,19 +7,19 @@ import VenueMap from "../components/ui/VenueMap";
 
 const Venue = () => {
   return (
-    <div className="container flex flex-col justify-center items-center text-4xl font-bold">
-    <div
-  className={`${banner_style}`}
-  style={{
-    backgroundImage: "url(https://images.unsplash.com/photo-1606857521015-7f9fcf423740?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8b2ZmaWNlfGVufDB8fDB8fHww)",
-    backgroundSize: "cover",
-    backgroundPosition: "center",
-  }}
->
-                <h2 className="text-slate-100 text-3xl sm:text-5xl md:text-6xl font-bold px-4">
-                  Our Venue
-                </h2>
-              </div>
+    <div className="w-full flex flex-col justify-center items-center text-4xl font-bold">
+      <div
+        className={`${banner_style}`}
+        style={{
+          backgroundImage: "url(https://images.unsplash.com/photo-1606857521015-7f9fcf423740?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8b2ZmaWNlfGVufDB8fDB8fHww)",
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+        }}
+      >
+        <h2 className="text-slate-100 text-3xl sm:text-5xl md:text-6xl font-bold px-4">
+          Our Venue
+        </h2>
+      </div>
       <div className="flex flex-col items-center text-center">
         <h2 className="text-base md:text-lg font-normal text-one mb-4">
           Proposed Conference Venue
@@ -36,17 +36,17 @@ const Venue = () => {
         </h3>
       </div>
 
-      <div className="flex flex-col lg:flex-row items-center my-6 gap-6">
-        <div className="lg:w-[40vw]">
+      <div className="flex flex-col lg:flex-row items-center justify-center my-6 gap-6 w-full px-4">
+        <div className="lg:w-[40vw] max-w-2xl">
           <img
             src="https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1396/restaurante-home-rooftop.jpg"
             alt="Venue"
             loading="lazy"
-            className="w-full sm:w-34 md:w-full lg:w-full h-[30vh] md:h-[40vh] lg:h-[50vh] object-cover rounded-xl"
+            className="w-full h-[30vh] md:h-[40vh] lg:h-[50vh] object-cover rounded-xl shadow-md"
           />
         </div>
-        <div className="w-full sm:w-34 lg:w-auto z-0">
-          <Suspense fallback={<div className='w-full h-[50vh] flex items-center justify-center'>Loading map...</div>}>
+        <div className="w-full lg:w-[40vw] max-w-2xl z-0">
+          <Suspense fallback={<div className='w-full h-[50vh] flex items-center justify-center bg-gray-100 rounded-xl'>Loading map...</div>}>
             <VenueMap />
           </Suspense>
         </div>

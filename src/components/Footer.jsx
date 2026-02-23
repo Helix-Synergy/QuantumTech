@@ -9,9 +9,9 @@ const Footer = () => {
   const nav_links = [
     { name: "About", link: "/about-Quantumtech-conclave" },
     { name: "Executive Panel", link: "/executive-panel-members/" },
-    { name: "Tracks", link: "/Quantumtech-conference-tracks/"},
+    { name: "Tracks", link: "/Quantumtech-conference-tracks/" },
     { name: "Orators", link: "/Quantumtech-orators" },
-    { name: "Schedule", link: "/Quantumtech-event-schedule"},
+    { name: "Schedule", link: "/Quantumtech-event-schedule" },
     { name: "Venue", link: "/venue" },
     { name: "Event Partners", link: "/event_partners" },
     { name: "Contact", link: "/Contact" },
@@ -31,6 +31,8 @@ const Footer = () => {
           />
           <br />
           <p>Innovations in QuantumTech: Connecting the World Through Knowledge and Breakthrough Technologies</p>
+
+
         </div>
       </div>
 
@@ -91,7 +93,7 @@ const Footer = () => {
           <div className="flex flex-row gap-2 items-start justify-center md:justify-start px-4 md:px-0 text-sm sm:text-base">
             <MapPin size="30" />
             <p className="text-left">
-            Vancouver | Canada
+              Vancouver | Canada
             </p>
           </div>
         </div>

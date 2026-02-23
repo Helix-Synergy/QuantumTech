@@ -11,7 +11,7 @@ const AboutUs = () => {
           src={about_img}
           alt="Dental Conference 2026"
           loading="lazy"
-          className="h-[80%] md:max-h-[100%] w-auto md:w-[80vh] md:mx-16 rounded-2xl object-cover"
+          className="h-[50%] md:max-h-[60%] w-auto md:w-[35vh] md:mx-12 rounded-2xl object-cover"
         />
       </div>
 
@@ -21,7 +21,7 @@ const AboutUs = () => {
           <span className="text-one">CRUX: "Digital Transformation and </span>{" "}
           the Future of Humanity
         </h1>
-        <p className="text-base my-2">
+        <p className="text-base my-2 text-justify">
           Impact of AI, Robotics, IoT, and Digital Technologies on society,
           ethics, and human evolution. Smart city infrastructure, urban
           planning, sustainable energy, mobility, and environmental tech.
