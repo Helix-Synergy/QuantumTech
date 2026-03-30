@@ -30,7 +30,7 @@ const AboutUs = () => {
           <Link
             className="text-accent font-bold"
             target="_blank"
-            to="https://helixconferences.com/blog.php"
+            // to="https://helixconferences.com/blog.php"
           ></Link>{" "}
         </p>
 

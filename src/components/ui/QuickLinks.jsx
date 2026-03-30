@@ -26,7 +26,7 @@ const links = [
     id: 'brochure-download',
     icon: Download,
     label: 'Brochure download',
-    // link: '/brochure-download'
+    link:'/QuantumTech.pdf'
   },
   {
     id: 'event-schedule',
