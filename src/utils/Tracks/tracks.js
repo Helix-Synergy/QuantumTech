@@ -1,25 +1,25 @@
 // // IMPORT ICONS
-// import adhd from '../../assets/track_icons/ADHD.png';
-// import community_nursing from '../../assets/track_icons/community_nursing.png';
-// import emergency_trauma_nursing from '../../assets/track_icons/emergency&trauma_nursing.png';
-// import geriatric_nursing from '../../assets/track_icons/geriatric_nursing.png';
-// import neonatal_nursing from '../../assets/track_icons/neonatal_nursing.png';
-// import oncology_cancer_care from '../../assets/track_icons/oncology&Cancer_care.png';
-// import pediatric_nursing from '../../assets/track_icons/pediatric_nursing.png';
-// import autism from '../../assets/track_icons/Autism.png';
-// import critical_care_nursing from '../../assets/track_icons/critical_care_nursing.png';
-// import epidemiology from '../../assets/track_icons/Epidemiology.png';
-// import infection_control_prevention from '../../assets/track_icons/infection_control_prevention.png';
-// import neurodiversity from '../../assets/track_icons/Neurodiversity.png';
-// import pain_management from '../../assets/track_icons/pain_management.png';
-// import radiology_nursing from '../../assets/track_icons/Radiology_nursing.png';
-// import chronic_disease_management from '../../assets/track_icons/chronic_disease_management.png';
-// import dentistry from '../../assets/track_icons/Dentistry.png';
-// import genetic_disorder from '../../assets/track_icons/genetic_disorder.png';
-// import mental_health_nursing from '../../assets/track_icons/mental_health_nursing.png';
-// import neurological_nursing from '../../assets/track_icons/neurological_nursing.png';
-// // import palliative_care from '../../assets/track_icons/Palliative Care.png';
-// import reproductive_health from '../../assets/track_icons/reproductive_health.png';
+// import adhd from '../../assets/track_icons/ADHD.webp';
+// import community_nursing from '../../assets/track_icons/community_nursing.webp';
+// import emergency_trauma_nursing from '../../assets/track_icons/emergency&trauma_nursing.webp';
+// import geriatric_nursing from '../../assets/track_icons/geriatric_nursing.webp';
+// import neonatal_nursing from '../../assets/track_icons/neonatal_nursing.webp';
+// import oncology_cancer_care from '../../assets/track_icons/oncology&Cancer_care.webp';
+// import pediatric_nursing from '../../assets/track_icons/pediatric_nursing.webp';
+// import autism from '../../assets/track_icons/Autism.webp';
+// import critical_care_nursing from '../../assets/track_icons/critical_care_nursing.webp';
+// import epidemiology from '../../assets/track_icons/Epidemiology.webp';
+// import infection_control_prevention from '../../assets/track_icons/infection_control_prevention.webp';
+// import neurodiversity from '../../assets/track_icons/Neurodiversity.webp';
+// import pain_management from '../../assets/track_icons/pain_management.webp';
+// import radiology_nursing from '../../assets/track_icons/Radiology_nursing.webp';
+// import chronic_disease_management from '../../assets/track_icons/chronic_disease_management.webp';
+// import dentistry from '../../assets/track_icons/Dentistry.webp';
+// import genetic_disorder from '../../assets/track_icons/genetic_disorder.webp';
+// import mental_health_nursing from '../../assets/track_icons/mental_health_nursing.webp';
+// import neurological_nursing from '../../assets/track_icons/neurological_nursing.webp';
+// // import palliative_care from '../../assets/track_icons/Palliative Care.webp';
+// import reproductive_health from '../../assets/track_icons/reproductive_health.webp';
 
 // // EXPORT TRACKS
 // export const tracks = [
@@ -46,36 +46,36 @@
 //   { name: "Reproductive Health", icon: reproductive_health }
 // ];
 
-import brain from "../../assets/track_icons/brain.png";
-import robot from "../../assets/track_icons/robot.png";
-import software from "../../assets/track_icons/software-application.png";
-import chemical from "../../assets/track_icons/solar-energy.png";
-import Robotics from "../../assets/track_icons/brain.png";
-import Aero from "../../assets/track_icons/airplane.png";
-import Industrial from "../../assets/track_icons/factory.png";
-import Auto from "../../assets/track_icons/electric-vehicle.png";
-import civil from "../../assets/track_icons/worker.png";
-import cyber from "../../assets/track_icons/cyber-security.png";
-import energy from "../../assets/track_icons/engery.png";
-import mech from "../../assets/track_icons/system.png";
-import space from "../../assets/track_icons/space.png";
-import sta from "../../assets/track_icons/satellite.png";
-import human from "../../assets/track_icons/self-employed.png";
-import quantum from "../../assets/track_icons/software-application.png";
-import solar from "../../assets/track_icons/solar-energy.png";
-import network from "../../assets/track_icons/networking.png";
-import digital from "../../assets/track_icons/software-application.png";
-import agriculture from "../../assets/track_icons/agriculture.png"
-import crypto from "../../assets/track_icons/cryptography.png"
-import optics from "../../assets/track_icons/internet.png"
-import software1 from "../../assets/track_icons/development.png"
-import communication1  from "../../assets/track_icons/meeting.png"
-import dna from "../../assets/track_icons/dna.png"
-import modern from "../../assets/track_icons/modernization.png"
-import applications from "../../assets/track_icons/application.png"
-import atom from "../../assets/track_icons/atom.png"
-import education from "../../assets/track_icons/online-education.png"
-import roboto from "../../assets/track_icons/robot (1).png"
+import brain from "../../assets/track_icons/brain.webp";
+import robot from "../../assets/track_icons/robot.webp";
+import software from "../../assets/track_icons/software-application.webp";
+import chemical from "../../assets/track_icons/solar-energy.webp";
+import Robotics from "../../assets/track_icons/brain.webp";
+import Aero from "../../assets/track_icons/airplane.webp";
+import Industrial from "../../assets/track_icons/factory.webp";
+import Auto from "../../assets/track_icons/electric-vehicle.webp";
+import civil from "../../assets/track_icons/worker.webp";
+import cyber from "../../assets/track_icons/cyber-security.webp";
+import energy from "../../assets/track_icons/engery.webp";
+import mech from "../../assets/track_icons/system.webp";
+import space from "../../assets/track_icons/space.webp";
+import sta from "../../assets/track_icons/satellite.webp";
+import human from "../../assets/track_icons/self-employed.webp";
+import quantum from "../../assets/track_icons/software-application.webp";
+import solar from "../../assets/track_icons/solar-energy.webp";
+import network from "../../assets/track_icons/networking.webp";
+import digital from "../../assets/track_icons/software-application.webp";
+import agriculture from "../../assets/track_icons/agriculture.webp"
+import crypto from "../../assets/track_icons/cryptography.webp"
+import optics from "../../assets/track_icons/internet.webp"
+import software1 from "../../assets/track_icons/development.webp"
+import communication1  from "../../assets/track_icons/meeting.webp"
+import dna from "../../assets/track_icons/dna.webp"
+import modern from "../../assets/track_icons/modernization.webp"
+import applications from "../../assets/track_icons/application.webp"
+import atom from "../../assets/track_icons/atom.webp"
+import education from "../../assets/track_icons/online-education.webp"
+import roboto from "../../assets/track_icons/robot (1).webp"
 export const tracks = [
   { name: "Quantum AI", icon: robot },
   { name: "Core Quantum Science", icon: software },

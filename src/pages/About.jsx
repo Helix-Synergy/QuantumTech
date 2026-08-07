@@ -97,7 +97,7 @@ const data = {
 
 const AboutPublicHealth = () => {
   return (
-    <div className="w-full 2xl:max-w-[1280px] mx-auto justify-center items-center text-center">
+    <div className="w-full  mx-auto justify-center items-center text-center">
       <div
         className={`${banner_style} w-full mx-auto about-banner`}
         style={{
@@ -120,7 +120,7 @@ const AboutPublicHealth = () => {
         <div className="flex justify-center mb-8">
           <div className="inline-flex items-center gap-2 bg-white px-6 py-2 rounded-full shadow-sm border border-gray-200 text-gray-700 font-medium text-lg">
             <span>📅</span>
-            <span>24<sup>th</sup> - 25<sup>th</sup> Sep 2026</span>
+            <span>22<sup>nd</sup> - 23<sup>rd</sup> Oct 2026</span>
           </div>
         </div>
 

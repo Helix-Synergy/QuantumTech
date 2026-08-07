@@ -1,34 +1,34 @@
-import johnMaesaka from "../../assets/Pannel Members/john.jpg";
-import consolatoSergi from "../../assets/Pannel Members/consolato.jpg";
-import saadTayyab from "../../assets/Pannel Members/saad.jpg";
-import berndBlobel from "../../assets/Pannel Members/bernd.jpg";
-import murrayMooYoung from "../../assets/Pannel Members/murray.jpg";
-import valasiaIakovoglou from "../../assets/Pannel Members/valasia.jpg";
-import vladlenSlepak from "../../assets/Pannel Members/vladlen.jpg";
-import yongXiaoWang from "../../assets/Pannel Members/yong.jpg";
+import johnMaesaka from "../../assets/Pannel Members/john.webp";
+import consolatoSergi from "../../assets/Pannel Members/consolato.webp";
+import saadTayyab from "../../assets/Pannel Members/saad.webp";
+import berndBlobel from "../../assets/Pannel Members/bernd.webp";
+import murrayMooYoung from "../../assets/Pannel Members/murray.webp";
+import valasiaIakovoglou from "../../assets/Pannel Members/valasia.webp";
+import vladlenSlepak from "../../assets/Pannel Members/vladlen.webp";
+import yongXiaoWang from "../../assets/Pannel Members/yong.webp";
 
-import johnMaesaka_banner from "../../assets/Pannel Banners/john_banner.jpg";
-import consolatoSergi_banner from "../../assets/Pannel Banners/consolato_banner.jpg";
-import saadTayyab_banner from "../../assets/Pannel Banners/saad_banner.jpg";
-import berndBlobel_banner from "../../assets/Pannel Banners/bernd_banner.jpg";
-import murrayMooYoung_banner from "../../assets/Pannel Banners/murray_banner.jpg";
-import valasiaIakovoglou_banner from "../../assets/Pannel Banners/valasia_banner.jpg";
-import vladlenSlepak_banner from "../../assets/Pannel Banners/vladlen_banner.jpg";
-import yongXiaoWang_banner from "../../assets/Pannel Banners/yong_banner.jpg";
+import johnMaesaka_banner from "../../assets/Pannel Banners/john_banner.webp";
+import consolatoSergi_banner from "../../assets/Pannel Banners/consolato_banner.webp";
+import saadTayyab_banner from "../../assets/Pannel Banners/saad_banner.webp";
+import berndBlobel_banner from "../../assets/Pannel Banners/bernd_banner.webp";
+import murrayMooYoung_banner from "../../assets/Pannel Banners/murray_banner.webp";
+import valasiaIakovoglou_banner from "../../assets/Pannel Banners/valasia_banner.webp";
+import vladlenSlepak_banner from "../../assets/Pannel Banners/vladlen_banner.webp";
+import yongXiaoWang_banner from "../../assets/Pannel Banners/yong_banner.webp";
 // images
-import velimir from "../../assets/Pannel Members/ver.jpg";
-import Panueo from "../../assets/Pannel Members/Paneuo.jpg";
-import Rd from "../../assets/Pannel Members/Rd.jpg";
-import Raenu from "../../assets/Pannel Members/Renu.jpg";
-import yew from "../../assets/Pannel Members/e1.jpg";
-import RamiImage from "../../assets/Pannel Members/e2.jpg";
-import AbdullahImage from "../../assets/Pannel Members/e3.jpg";
-import vladimirGChigrinov from "../../assets/Pannel Members/e4.jpg";
-import mohammadArifKamal from "../../assets/Pannel Members/e5.jpg";
-import alirezaHeidari from "../../assets/Pannel Members/e6.jpg";
-import jiashengZhu from "../../assets/Pannel Members/e7.jpg";
-import ramanSingh from "../../assets/Pannel Members/e8.jpg";
-import uqbahIqbal from "../../assets/Pannel Members/e9.jpg";
+import velimir from "../../assets/Pannel Members/ver.webp";
+import Panueo from "../../assets/Pannel Members/Paneuo.webp";
+import Rd from "../../assets/Pannel Members/Rd.webp";
+import Raenu from "../../assets/Pannel Members/Renu.webp";
+import yew from "../../assets/Pannel Members/e1.webp";
+import RamiImage from "../../assets/Pannel Members/e2.webp";
+import AbdullahImage from "../../assets/Pannel Members/e3.webp";
+import vladimirGChigrinov from "../../assets/Pannel Members/e4.webp";
+import mohammadArifKamal from "../../assets/Pannel Members/e5.webp";
+import alirezaHeidari from "../../assets/Pannel Members/e6.webp";
+import jiashengZhu from "../../assets/Pannel Members/e7.webp";
+import ramanSingh from "../../assets/Pannel Members/e8.webp";
+import uqbahIqbal from "../../assets/Pannel Members/e9.webp";
 export const panel_members_about = [
   {
     id: "velimir",
@@ -155,7 +155,7 @@ export const velimir_data = {
   about:
     " Dr. Velimir V Vesselinov is the CTO and co-founder of EnvTrace. He spent over 20 years as a scientist at Los Alamos National Laboratory and was a tenured professor at the University of Mining and Geology, Sofia, Bulgaria. He holds an M.Sc. in geological engineering and a Ph.D. in engineering hydrology. Dr. Vesselinov has led numerous multi-institutional research projects on geologic carbon storage, climate change, and more. He has developed novel methods and software in data analytics, statistical analyses, and machine learning, earning 2 R&D100 awards and a machine-learning patent. He has published over 100 papers with an h-index of 30.",
   banner:
-    "https://t4.ftcdn.net/jpg/07/68/48/19/360_F_768481918_VmWYi1nQVP0grVGjBBUJ7qNomt0onwR0.jpg",
+    "https://t4.ftcdn.net/jpg/07/68/48/19/360_F_768481918_VmWYi1nQVP0grVGjBBUJ7qNomt0onwR0.webp",
   link: "/executive-panel-members/velimir",
 };
 
@@ -191,7 +191,7 @@ export const paulo_cesar_de_morais_data = {
   about:
     "Professor De Morais, PhD, was full Professor of Physics at the University of Brasilia (UnB) – Brazil up to 2013. UnB’s Emeritus Professor (2014); Visiting Professor at the Huazhong University of Science and Technology (HUST) – China (2012-2015); Distinguished Professor at the Anhui University (AHU) – China (2016-2019); Full Professor at the Catholic University of Brasília (CUB) – Brazil (since 2018); CNPq-1A Research Fellow since 2010; 2007 Master Research Prize from UnB. Held two-years (1987-1988) post-doc position with Bell Communications Research, New Jersey – USA. Doctoral degree in Solid State Physics (1986) from the Federal University of Minas Gerais (UFMG) – Brazil. With more than 12,500 citations, He has published more than 500 papers (Web of Science) and more than 16 patents.",
   banner:
-    "https://wallpapers.com/images/hd/brazil-flag-in-silk-ipri8roaxci23qo3.jpg",
+    "https://wallpapers.com/images/hd/brazil-flag-in-silk-ipri8roaxci23qo3.webp",
   link: "/executive-panel-members/Paulo",
 };
 
@@ -215,7 +215,7 @@ export const rami_ahmad_el_nabulsi_data = {
   about:
     "Rami Ahmad El-Nabulsi holds a PhD in Particle Physics, Mathematical Physics and Modeling from Provence University (currently Aix-Marseille University), France and a diploma of advanced studies in Plasma Physics and Radiation Astrophysics from the same institution. He worked with different worldwide research departments in UK, South Korea, China, Greece, Thailand, India, Europe, etc. He is the author of more than 385 peer-reviewed papers in peer-refereed reputed journals and a reviewer for more than 200 scientific journals. He has been selected as the World’s Top 2% Scientists 2021 and 2022 (by Stanford University). His research ranges from applied mathematics to theoretical physics.",
   banner:
-    "https://wallpapers.com/images/hd/france-flag-waving-on-wind-zxbe7au3q3p1d2yy.jpg",
+    "https://wallpapers.com/images/hd/france-flag-waving-on-wind-zxbe7au3q3p1d2yy.webp",
   link: "/executive-panel-members/rami-ahmad-el-nabulsi",
 };
 
@@ -227,7 +227,7 @@ export const abdullah_aydin_data = {
   about:
     "Abdullah Aydın is a Professor of Science/Chemistry Education at Kırşehir Ahi Evran University, Turkey. He holds a Master’s in Analytical Chemistry from Uludağ University (1995) and a Ph.D. from Gazi University (2004). Abdullah is on the editorial teams of 74 international journals and has received 11 excellence awards in reviewing. He has numerous committee memberships and has earned both national and international awards for his contributions. His research focuses on Analytical Chemistry, trace element analysis, and materials science. For more details, check out VDGOOD Technology Factory.",
   banner:
-    "https://cdn.pixabay.com/photo/2022/06/22/09/59/turkey-7277574_640.png",
+    "https://cdn.pixabay.com/photo/2022/06/22/09/59/turkey-7277574_640.webp",
   link: "/executive-panel-members/abdullah-aydin",
 };
 
@@ -263,7 +263,7 @@ export const alireza_heidari_data = {
   about:
     "Prof. Dr. Alireza Heidari is a Full Distinguished Professor and Academic Tenure of Chemistry at California South University (CSU), Irvine, USA, holding Enrico Fermi Distinguished Chair in Molecular Spectroscopy. He holds double postdocs and extensive expertise in Biophysical Chemistry, Quantum Chemistry, Nanochemistry, and more. With numerous publications, and participation in over 900 international conferences, he has taught at various universities worldwide and authored over 20 books. Currently, he leads the Cancer Research Institute and BioSpectroscopy Core Research Laboratory at CSU.",
   banner:
-    "https://t4.ftcdn.net/jpg/07/68/48/19/360_F_768481918_VmWYi1nQVP0grVGjBBUJ7qNomt0onwR0.jpg",
+    "https://t4.ftcdn.net/jpg/07/68/48/19/360_F_768481918_VmWYi1nQVP0grVGjBBUJ7qNomt0onwR0.webp",
   link: "/executive-panel-members/alireza-heidari",
 };
 

@@ -1,5 +1,5 @@
 import React, { Suspense } from "react";
-import { MapPin, PlaneIcon, Star } from "lucide-react";
+import { MapPin } from "lucide-react";
 import { visit_places } from "../utils/Venue/Venue";
 import { banner_style } from "../Styles/styles";
 import VenueMap from "../components/ui/VenueMap";
@@ -9,9 +9,9 @@ const Venue = () => {
   return (
     <div className="w-full flex flex-col justify-center items-center text-4xl font-bold">
       <div
-        className={`${banner_style}`}
+        className={`${banner_style} venue-banner`}
         style={{
-          backgroundImage: "url(https://images.unsplash.com/photo-1606857521015-7f9fcf423740?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8b2ZmaWNlfGVufDB8fDB8fHww)",
+          backgroundImage: "url('https://images.unsplash.com/photo-1606857521015-7f9fcf423740?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8b2ZmaWNlfGVufDB8fDB8fHww')",
           backgroundSize: "cover",
           backgroundPosition: "center",
         }}
@@ -40,7 +40,7 @@ const Venue = () => {
       <div className="flex flex-col lg:flex-row items-center justify-center my-6 gap-6 w-full px-4">
         <div className="lg:w-[40vw] max-w-2xl">
           <img
-            src="https://static-resources-elementor.mirai.com/wp-content/uploads/sites/1396/restaurante-home-rooftop.jpg"
+            src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2069&auto=format&fit=crop"
             alt="Venue"
             loading="lazy"
             className="w-full h-[30vh] md:h-[40vh] lg:h-[50vh] object-cover rounded-xl shadow-md"

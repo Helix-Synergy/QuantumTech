@@ -16,7 +16,7 @@ export const faqData = [
   },
   {
     question: "When and where will QUANTUMTECH-2026 take place?",
-    answer: "The conference will be held virtually on Sep 24-25, 2026.",
+    answer: "The conference will be held virtually on Oct 22-23, 2026.",
   },
   {
     question: "What are the highlights of the World Quantum Technology Summit?",

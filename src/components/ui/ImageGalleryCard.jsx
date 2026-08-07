@@ -12,7 +12,7 @@ const ImageGalleryCard = () => {
           className="h-44 w-full sm:w-40 object-cover rounded-xl"
         />
         <img
-          src="https://png.pngtree.com/thumb_back/fh260/background/20220718/pngtree-buildings-in-universal-citywalk-located-at-universal-studios-japan-in-osaka-photo-image_32768450.jpg"
+          src="https://png.pngtree.com/thumb_back/fh260/background/20220718/pngtree-buildings-in-universal-citywalk-located-at-universal-studios-japan-in-osaka-photo-image_32768450.webp"
         alt="VenueImage2"
           loading="lazy"
           className="h-44 w-full sm:w-[60%] object-cover rounded-xl"

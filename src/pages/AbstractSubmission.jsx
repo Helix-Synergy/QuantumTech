@@ -53,8 +53,9 @@ const AbstractSubmission = () => {
         }
       });
 
+      const apiUrl = process.env.REACT_APP_BACKEND_URL;
       await axios.post(
-        "https://backend-code-6vqy.onrender.com/abstract-submission",
+        `${apiUrl}/abstract-submission`,
         formData,
         {
           headers: { "Content-Type": "multipart/form-data" },
@@ -125,7 +126,7 @@ const AbstractSubmission = () => {
         className={`${banner_style} w-full mx-auto abstract-banner`}
         style={{
           backgroundImage:
-            "url('https://ursonline.org/wp-content/uploads/2024/06/Abstrat-submission.jpg')",
+            "url('https://ursonline.org/wp-content/uploads/2024/06/Abstrat-submission.webp')",
           backgroundSize: "cover",
           backgroundPosition: "center",
           backgroundRepeat: "no-repeat",

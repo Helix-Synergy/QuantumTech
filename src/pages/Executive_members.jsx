@@ -6,12 +6,12 @@ import { banner_style } from "../Styles/styles";
 
 const Executive_members = () => {
   return (
-    <section className="cw-full 2xl:max-w-[1280px] mx-auto justify-center items-center text-center">
+    <section className="cw-full  mx-auto justify-center items-center text-center">
       {/* Banner Section */}
     <div
   className={`${banner_style} mx-auto text-one executive-panel-banner w-full`}
   style={{
-    backgroundImage: "url('https://techmatics.helixconferences.com/wp-content/uploads/2024/12/tech-3.jpg')",
+    backgroundImage: "url('https://images.unsplash.com/photo-1556761175-4b46a572b786?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8Ym9hcmRyb29tfGVufDB8fDB8fHww')",
     backgroundSize: "cover",
     backgroundPosition: "center",
     backgroundRepeat: "no-repeat",

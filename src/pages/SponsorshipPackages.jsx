@@ -1,10 +1,10 @@
 import { Sparkles} from "lucide-react";
 import React from "react";
 // import { Link } from "react-router-dom";
-import silver from "../assets/badges/silver.png"
-import gold from "../assets/badges/gold.png"
-import platinum from "../assets/badges/platinum.png"
-import exhibitor from "../assets/badges/exhibitor.png"
+import silver from "../assets/badges/silver.webp"
+import gold from "../assets/badges/gold.webp"
+import platinum from "../assets/badges/platinum.webp"
+import exhibitor from "../assets/badges/exhibitor.webp"
 import { banner_style } from "../Styles/styles";
 
 const sponsorshipPackages = [
@@ -86,7 +86,7 @@ const last_item = [
 
 const SponsorshipPackages = () => {
   return (
-    <div className="w-full 2xl:max-w-[1280px] mx-auto justify-center items-center text-center">
+    <div className="w-full  mx-auto justify-center items-center text-center">
     <div
   className={`${banner_style} w-full mx-auto event-partners-banner`}
   style={{

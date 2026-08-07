@@ -93,11 +93,9 @@
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
-  border-radius: 20px;
-  width: 90%;
-}
-
-/* Hide scrollbars */
+  border-radius: 0;
+  width: 100%;
+}/* Hide scrollbars */
 .scrollbar-hide::-webkit-scrollbar {
   display: none;
 }

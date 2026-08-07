@@ -4,8 +4,8 @@ import { banner_style } from "../Styles/styles";
 
 const Schedule = () => {
   return (
-    <div className="container mx-auto ">
-      <section className="container w-[90%] mx-auto flex flex-col items-center justify-center">
+    <div className="w-full">
+      <section className="w-full mx-auto justify-center items-center text-center">
       <div
   className={`${banner_style} schedule-banner`}
   style={{

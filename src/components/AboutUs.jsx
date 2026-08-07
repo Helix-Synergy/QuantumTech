@@ -1,5 +1,5 @@
 import React from "react";
-import about_img from "../assets/logo.png";
+import about_img from "../assets/logo.webp";
 import { Link } from "react-router-dom";
 
 const AboutUs = () => {

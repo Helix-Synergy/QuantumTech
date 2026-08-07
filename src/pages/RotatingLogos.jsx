@@ -2,24 +2,24 @@ import React, { useEffect, useState } from "react";
 import { Sparkle } from "lucide-react";
 
 // Importing the images
-import Agric from "../assets/tracks/Agri-engenerring.jpg";
-import Aero from "../assets/tracks/Areospace-enegneering-02.jpg";
-import Auto from "../assets/tracks/Automobile-engeneering.jpg";
-import BigData from "../assets/tracks/Big-data.jpg";
-import Chemical from "../assets/tracks/Chemical-engineering.jpg";
-import civil from "../assets/tracks/civil-eng.jpg";
-import communication from "../assets/tracks/Communication-1.jpg";
-import industry from "../assets/tracks/Industrial-engeneering.jpg";
-import It from "../assets/tracks/Information-Technology.jpg";
-import blockchain from "../assets/tracks/m1.jpg";
-import indu from "../assets/tracks/m2.jpg";
-import Ai from "../assets/tracks/m3.jpg";
-import machine from "../assets/tracks/machine-laerning.jpg";
-import marine from "../assets/tracks/Marine-image-3.jpg";
-import mech from "../assets/tracks/mech-.-image.jpg";
-import nano from "../assets/tracks/nano-eng.jpg";
-import Robotics from "../assets/tracks/Robotics.jpg";
-import iot from "../assets/tracks/The-Internet-of-Things.jpg";
+import Agric from "../assets/tracks/Agri-engenerring.webp";
+import Aero from "../assets/tracks/Areospace-enegneering-02.webp";
+import Auto from "../assets/tracks/Automobile-engeneering.webp";
+import BigData from "../assets/tracks/Big-data.webp";
+import Chemical from "../assets/tracks/Chemical-engineering.webp";
+import civil from "../assets/tracks/civil-eng.webp";
+import communication from "../assets/tracks/Communication-1.webp";
+import industry from "../assets/tracks/Industrial-engeneering.webp";
+import It from "../assets/tracks/Information-Technology.webp";
+import blockchain from "../assets/tracks/m1.webp";
+import indu from "../assets/tracks/m2.webp";
+import Ai from "../assets/tracks/m3.webp";
+import machine from "../assets/tracks/machine-laerning.webp";
+import marine from "../assets/tracks/Marine-image-3.webp";
+import mech from "../assets/tracks/mech-.-image.webp";
+import nano from "../assets/tracks/nano-eng.webp";
+import Robotics from "../assets/tracks/Robotics.webp";
+import iot from "../assets/tracks/The-Internet-of-Things.webp";
 import { Link } from "react-router-dom";
 
 const routes = {
@@ -74,7 +74,7 @@ export const tracks = [
   },
 
   {
-    image: "https://www.shutterstock.com/image-illustration/post-quantum-cryptography-resistant-shield-600nw-2572533271.jpg",
+    image: "https://www.shutterstock.com/image-illustration/post-quantum-cryptography-resistant-shield-600nw-2572533271.webp",
     title: "Cryptography & Cybersecurity",
     description: (
       <>
@@ -181,7 +181,7 @@ export const tracks = [
   },
 
   {
-    image: "https://bloximages.newyork1.vip.townnews.com/santafenewmexican.com/content/tncms/assets/v3/editorial/d/da/dda0d32a-bb90-50bc-81d8-ab4aaf370425/58733431bdd0c.image.jpg",
+    image: "https://bloximages.newyork1.vip.townnews.com/santafenewmexican.com/content/tncms/assets/v3/editorial/d/da/dda0d32a-bb90-50bc-81d8-ab4aaf370425/58733431bdd0c.image.webp",
     title: "Quantum Cosmology",
     description: (
       <>
@@ -259,7 +259,7 @@ export const tracks = [
   },
 
   {
-    image: "https://quantumzeitgeist.com/wp-content/uploads/edukatin.jpg",
+    image: "https://quantumzeitgeist.com/wp-content/uploads/edukatin.webp",
     title: "Quantum Education & Training",
     description: (
       <>
