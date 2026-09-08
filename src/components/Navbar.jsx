@@ -1,8 +1,10 @@
 import React, { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { Link, NavLink, useLocation } from "react-router-dom";
-import logo from "../assets/logo.webp";
+
 import "../Styles/GoogleTranslate.css";
+
+const logo = "/cos - 2026 3.png";
 
 const Navbar = () => {
   const location = useLocation();

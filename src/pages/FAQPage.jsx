@@ -10,12 +10,12 @@ const faqLinks = {
 
 export const faqData = [
   {
-    question: "What is QUANTUMTECH-2026?",
+    question: "What is QUANTUMTECH-2027?",
     answer:
-      "QUANTUMTECH-2026, officially known as the “World Science & Technology Summit” (QUANTUMTECH-2026), is a major international technology event organized by Helix Conferences. It brings together Tech Professionals, Innovators, Researchers, and Industry Leaders to discuss breakthroughs across modern technologies.",
+      "QUANTUMTECH-2027, officially known as the “World Science & Technology Summit” (QUANTUMTECH-2027), is a major international technology event organized by Helix Conferences. It brings together Tech Professionals, Innovators, Researchers, and Industry Leaders to discuss breakthroughs across modern technologies.",
   },
   {
-    question: "When and where will QUANTUMTECH-2026 take place?",
+    question: "When and where will QUANTUMTECH-2027 take place?",
     answer: "The conference will be held virtually on Oct 22-23, 2026.",
   },
   {
@@ -34,7 +34,7 @@ export const faqData = [
           rel="noopener noreferrer"
           className="text-blue-600 underline"
         >
-          QUANTUMTECH-2026 Tracks
+          QUANTUMTECH-2027 Tracks
         </a>
         .
       </>
@@ -53,7 +53,7 @@ export const faqData = [
     ),
   },
   {
-    question: "How can I submit an abstract for QUANTUMTECH-2026?",
+    question: "How can I submit an abstract for QUANTUMTECH-2027?",
     answer: (
       <>
         You can submit your abstract{" "}

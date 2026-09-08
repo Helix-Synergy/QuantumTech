@@ -1,5 +1,5 @@
 import React, { Suspense } from "react";
-import { MapPin } from "lucide-react";
+import { MapPin, Plane, Star } from "lucide-react";
 import { visit_places } from "../utils/Venue/Venue";
 import { banner_style } from "../Styles/styles";
 import VenueMap from "../components/ui/VenueMap";
@@ -28,7 +28,7 @@ const Venue = () => {
           {/* <MapPin /> Coming Soon */}
         </h1>
         <p className="text-sm md:text-[15px] flex flex-row items-center font-normal justify-center">
-          <PlaneIcon className="mr-1" />
+          <Plane className="mr-1" />
           {/* Valencia International Airport (Manises), Valencia, Spain */} 
           {/* Coming soon */}
         </p>

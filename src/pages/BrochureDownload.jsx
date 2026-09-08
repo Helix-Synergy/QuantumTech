@@ -63,10 +63,10 @@ const BrochureDownload = () => {
           message: "Form submitted successfully! Your brochure download is starting now.",
         });
 
-        // Trigger local brochure download of /QUANTUMTECH.pdf
+        // Trigger local brochure download of /QUANTUMTECH 2027.pdf
         const link = document.createElement("a");
-        link.href = "/QUANTUMTECH.pdf";
-        link.setAttribute("download", "QUANTUMTECH.pdf");
+        link.href = "/QUANTUMTECH 2027.pdf";
+        link.setAttribute("download", "QUANTUMTECH 2027.pdf");
         document.body.appendChild(link);
         link.click();
         document.body.removeChild(link);

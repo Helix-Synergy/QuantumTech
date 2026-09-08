@@ -9,7 +9,7 @@ const AboutUs = () => {
       <div className="flex justify-center">
         <img
           src={about_img}
-          alt="Dental Conference 2026"
+          alt="QUANTUMTECH 2027"
           loading="lazy"
           className="h-[50%] md:max-h-[60%] w-auto md:w-[35vh] md:mx-12 rounded-2xl object-cover"
         />
