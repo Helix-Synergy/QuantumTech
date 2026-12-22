@@ -12,11 +12,11 @@ const Home = () => {
         {/* Content */}
         <div className="relative z-2 flex flex-col items-start px-1 md:px-8 mt-4 justify-center h-full text-gray-100 text-2xl md:text-3xl font-bold">
           <div className="flex flex-row items-end gap-4">
-            <h2 className="text-gray-300 text-shadow-md font-bold text-5xl md:text-6xl"> Feb </h2>
+            <h2 className="text-gray-300 text-shadow-md font-bold text-5xl md:text-6xl"> Sep </h2>
 
             <div className="flex flex-col justify-center items-start leading-tight">
               <p className="text-base md:text-lg font-bold text-gray-200">
-                22-23 | 2027
+                24-25 | 2027
               </p>
               <p className="text-base md:text-lg font-bold text-gray-200">
                 Osaka | Japan
