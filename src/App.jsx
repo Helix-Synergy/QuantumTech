@@ -29,28 +29,28 @@ const SITE_URL = "https://quantumtech.helixconferences.com";
 
 const pageMetadata = {
   "/": {
-    title: "QUANTUMTECH-2027 | World Science & Technology Summit",
-    description: "Explore QUANTUMTECH-2027, the World Science & Technology Summit connecting researchers, technology professionals and industry leaders.",
+    title: "QUANTUMTECH-2027 | World Quantam Technology Summit",
+    description: "Explore QUANTUMTECH-2027, the World Quantam Technology Summit connecting researchers, technology professionals and industry leaders.",
   },
   "/executive-panel-members/": {
     title: "Executive Panel | QUANTUMTECH-2027",
-    description: "Meet the executive panel members supporting the World Science & Technology Summit, QUANTUMTECH-2027.",
+    description: "Meet the executive panel members supporting the World Quantam Technology Summit, QUANTUMTECH-2027.",
   },
   "/Quantumtech-orators": {
     title: "Speakers & Orators | QUANTUMTECH-2027",
-    description: "Discover the speakers and orators contributing expertise to the World Science & Technology Summit, QUANTUMTECH-2027.",
+    description: "Discover the speakers and orators contributing expertise to the World Quantam Technology Summit, QUANTUMTECH-2027.",
   },
   "/about-Quantumtech-conclave": {
     title: "About the Summit | QUANTUMTECH-2027",
-    description: "Learn about the World Science & Technology Summit and its focus on research, technology and innovation.",
+    description: "Learn about the World Quantam Technology Summit and its focus on research, technology and innovation.",
   },
   "/Quantumtech-event-schedule": {
     title: "Event Schedule | QUANTUMTECH-2027",
-    description: "View the programme and session schedule for the World Science & Technology Summit, QUANTUMTECH-2027.",
+    description: "View the programme and session schedule for the World Quantam Technology Summit, QUANTUMTECH-2027.",
   },
   "/venue": {
     title: "Venue & Participation | QUANTUMTECH-2027",
-    description: "Find venue and participation information for the World Science & Technology Summit, QUANTUMTECH-2027.",
+    description: "Find venue and participation information for the World Quantam Technology Summit, QUANTUMTECH-2027.",
   },
   "/contact": {
     title: "Contact the Organisers | QUANTUMTECH-2027",
@@ -58,11 +58,11 @@ const pageMetadata = {
   },
   "/Quantumtech-conference-tracks/": {
     title: "Conference Tracks | QUANTUMTECH-2027",
-    description: "Explore the research and technology themes covered by the World Science & Technology Summit, QUANTUMTECH-2027.",
+    description: "Explore the research and technology themes covered by the World Quantam Technology Summit, QUANTUMTECH-2027.",
   },
   "/abstract-submission": {
     title: "Abstract Submission | QUANTUMTECH-2027",
-    description: "Submit your research abstract for consideration at the World Science & Technology Summit, QUANTUMTECH-2027.",
+    description: "Submit your research abstract for consideration at the World Quantam Technology Summit, QUANTUMTECH-2027.",
   },
   "/brochure-download": {
     title: "Download the Conference Brochure | QUANTUMTECH-2027",
@@ -74,7 +74,7 @@ const pageMetadata = {
   },
   "/event_partners": {
     title: "Sponsorship & Event Partners | QUANTUMTECH-2027",
-    description: "Explore sponsorship and event partnership opportunities for the World Science & Technology Summit, QUANTUMTECH-2027.",
+    description: "Explore sponsorship and event partnership opportunities for the World Quantam Technology Summit, QUANTUMTECH-2027.",
   },
 };
 
@@ -84,7 +84,7 @@ function RouteMetadata() {
   useEffect(() => {
     const metadata = pageMetadata[pathname] || {
       title: "Speakers & Organising Committee | QUANTUMTECH-2027",
-      description: "Explore the speakers and organising committee associated with the World Science & Technology Summit, QUANTUMTECH-2027.",
+      description: "Explore the speakers and organising committee associated with the World Quantam Technology Summit, QUANTUMTECH-2027.",
     };
     const canonicalUrl = `${SITE_URL}${pathname === "/" ? "/" : pathname}`;
 
