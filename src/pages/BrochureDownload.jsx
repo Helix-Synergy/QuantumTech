@@ -142,7 +142,7 @@ const BrochureDownload = () => {
         }}
       >
         <h1 className="text-black-100 text-3xl sm:text-5xl md:text-6xl font-bold px-4">
-          {/* Brochure Download */}
+          Download the QUANTUMTECH-2027 Brochure
         </h1>
       </div>
 

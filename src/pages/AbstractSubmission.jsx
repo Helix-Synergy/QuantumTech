@@ -133,7 +133,7 @@ const AbstractSubmission = () => {
         }}
       >
         <h1 className="text-black-100 text-3xl sm:text-5xl md:text-6xl font-bold px-4">
-          {/* Abstract Submission */}
+          Abstract Submission for QUANTUMTECH-2027
         </h1>
       </div>
 
