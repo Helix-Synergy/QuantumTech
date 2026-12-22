@@ -164,7 +164,7 @@ const Faq = () => {
 
   return (
     <div className="max-w-3xl mx-auto px-4 py-8">
-      <h2 className="text-3xl font-bold mb-6 text-center">Frequently Asked Questions</h2>
+      <h1 className="text-3xl font-bold mb-6 text-center">Frequently Asked Questions</h1>
       {faqData.map((item, index) => (
         <div key={index} className="border-b border-gray-300 mb-4">
           <button
