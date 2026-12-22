@@ -30,7 +30,7 @@ function RouteCanonical() {
   const location = useLocation();
 
   useEffect(() => {
-    const pathname = location.pathname === "/" ? "/" : location.pathname.replace(/\\/+$/, "");
+    const pathname = location.pathname === "/" ? "/" : location.pathname.replace(/\/+$/, "");
     const canonicalUrl = `${window.location.origin}${pathname}`;
     let canonical = document.querySelector('link[rel="canonical"]');
 
