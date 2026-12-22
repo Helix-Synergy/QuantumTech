@@ -12,11 +12,11 @@ const Home = () => {
         {/* Content */}
         <div className="relative z-2 flex flex-col items-start px-1 md:px-8 mt-4 justify-center h-full text-gray-100 text-2xl md:text-3xl font-bold">
           <div className="flex flex-row items-end gap-4">
-            <h2 className="text-gray-300 text-shadow-md font-bold text-5xl md:text-6xl"> Sep </h2>
+            <h2 className="text-gray-300 text-shadow-md font-bold text-5xl md:text-6xl"> Feb </h2>
 
             <div className="flex flex-col justify-center items-start leading-tight">
               <p className="text-base md:text-lg font-bold text-gray-200">
-                24-25 | 2027
+                22-23 | 2027
               </p>
               <p className="text-base md:text-lg font-bold text-gray-200">
                 Osaka | Japan
@@ -25,7 +25,7 @@ const Home = () => {
           </div>
 
           <h1 className="text-3xl md:text-6xl my-4 w-full md:w-[90vw] text-gray-100">
-            World Science & Technology Summit
+            World Quantam Technology Summit
           </h1>
 
           <p className="text-2xl md:text-5xl text-gray-300">QUANTUMTECH-2027</p>

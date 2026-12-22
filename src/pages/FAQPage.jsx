@@ -12,11 +12,11 @@ export const faqData = [
   {
     question: "What is QUANTUMTECH-2027?",
     answer:
-      "QUANTUMTECH-2027, officially known as the “World Science & Technology Summit” (QUANTUMTECH-2027), is a major international technology event organized by Helix Conferences. It brings together Tech Professionals, Innovators, Researchers, and Industry Leaders to discuss breakthroughs across modern technologies.",
+      "QUANTUMTECH-2027, officially known as the “World Quantam Technology Summit” (QUANTUMTECH-2027), is a major international technology event organized by Helix Conferences. It brings together Tech Professionals, Innovators, Researchers, and Industry Leaders to discuss breakthroughs across modern technologies.",
   },
   {
     question: "When and where will QUANTUMTECH-2027 take place?",
-    answer: "The conference will be held on September 24–25, 2027, in Osaka, Japan.",
+    answer: "The conference will be held on February 22–23, 2027, in Osaka, Japan.",
   },
   {
     question: "What are the highlights of the World Quantum Technology Summit?",
