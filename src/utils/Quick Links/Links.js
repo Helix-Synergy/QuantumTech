@@ -1,15 +1,12 @@
 import { Facebook, Instagram, Youtube, Linkedin } from "lucide-react";
 
-
-//Social Links
-
+// Social Links
 export const socialLinks = [
   {
     id: "facebook",
     name: "Facebook",
     url: "https://www.facebook.com/profile.php?id=61576697796195",
     icon: <Facebook size={18} />,
-  }, />,
   },
   {
     id: "instagram",
@@ -45,4 +42,3 @@ export const WhatsAppIcon = ({ className }) => (
     />
   </svg>
 );
-
